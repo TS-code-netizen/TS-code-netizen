@@ -14,7 +14,7 @@ I enjoy learning AI. I spend my time building agents, training models, working w
 
 - 📚 **Model Training:** QLoRa, LoRA, Fine Tuning, Transfer Learning
 - 📚 **Gen AI Models:** SLM, Gemma Models, Llama Models, Diffusion Models
-- 📚 **Agent Orchestration:** LangChain, LangGraph, RAG, MCP, Skills, OpenClaw, Google ADK, Google A2A 
+- 📚 **Agent Orchestration:** LangChain, LangGraph, RAG, MCP, Skills, OpenClaw
 - 📚 **Deep Learning Models:** CNNs, Transformers 
 - 📚 **Data Handling:** Data Cleaning, Feature Engineering, Pandas, NumPy, Web Scraping 
 - 📚 **Framework/Architecture:** llama.cpp, Tensorflow, PyTorch, Django, FastAPI, Flask
